@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "it.garageinventory.app",
+      "sha256_cert_fingerprints": [
+        "B9:30:1D:78:96:29:51:0D:9D:10:9B:77:1F:FB:DC:32:14:83:D1:6E:33:62:AC:AC:A2:4B:C5:50:E6:28:F0:4A"
+      ]
+    }
+  }
+]
